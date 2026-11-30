@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
-    "@types/react": "~19.3.0",
+    "@types/react": "~19.3.3",
     "react-native-dotenv": "^5.0.0",
     "typescript": "^7.0.2"
   },
