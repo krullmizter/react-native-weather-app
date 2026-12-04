@@ -2242,10 +2242,10 @@ expo-keep-awake@~58.0.4:
   resolved "https://registry.yarnpkg.com/expo-keep-awake/-/expo-keep-awake-58.0.4.tgz#2e184c222bcf0870d246fc073220c021ba84d4cc"
   integrity sha512-zXJJRBwMpWl2Q2Aj9rksMe1ncz6aphOPqYnG3rTkCFALZiM22xQCqpQqBloDcQ6g4RdGTy++lRnsDX7MWpK1qw==
 
-expo-location@^58.0.22:
-  version "58.0.22"
-  resolved "https://registry.yarnpkg.com/expo-location/-/expo-location-58.0.22.tgz#4f1353bcce58bfbfa178c51cc67a92ef52750ee6"
-  integrity sha512-riZCEjY9//enExdweKSMNvjGS2AGCNG7Z8NJa+3GP5In+ZtrPdkbnhPo3JHwhWZE0NE72yv2t+AKPWauen3fkA==
+expo-location@^58.0.23:
+  version "58.0.23"
+  resolved "https://registry.yarnpkg.com/expo-location/-/expo-location-58.0.23.tgz#7f9c5621fe3400abd33e12939bbc3ed3e8719e67"
+  integrity sha512-uGKJkguf3v2mUsmK2GtvuvSx6++Aj1yZHIrRhbyO2yz+bwNMKN3lJgK89BQ4M9aszkGeg8hVpWClPyK8RglARg==
   dependencies:
     "@expo/image-utils" "^0.12.7"
 
