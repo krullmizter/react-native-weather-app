@@ -970,10 +970,10 @@
   resolved "https://registry.yarnpkg.com/@expo/log-box-utils/-/log-box-utils-59.0.0.tgz#753807da3e65190ad58a963d3ef6d340aca7b948"
   integrity sha512-h5bg99FNnF5ODebza9z/yOGxTeIiAVs5e96kZCCdrSZTNtD1fdueS13+V8R+Ona1spqFV3sYHx15bJCjpZU+SA==
 
-"@expo/log-box@^58.0.13":
-  version "58.0.15"
-  resolved "https://registry.yarnpkg.com/@expo/log-box/-/log-box-58.0.15.tgz#27680687a3fd29f7ce807095f38634701c421b4b"
-  integrity sha512-IBpaJcTdJlSqmiEtyI9XDiNPSRUZNpeWdRbzE4ic6I4k17mpy0LxWJ4Mz2hB7B48b9BrleUKFeZ+6VseglmvGQ==
+"@expo/log-box@^58.0.16":
+  version "58.0.16"
+  resolved "https://registry.yarnpkg.com/@expo/log-box/-/log-box-58.0.16.tgz#b5b6c04ec9f8795d6dee1b14c2d17f6a4be43a8d"
+  integrity sha512-4/0NuTxzegCMlvCCkueKGSeaYDCN044nmnV6ST7BlhH57DOAr6amCbBU6g5h0gU//qKF8SheuaXN6IPUR/sJBQ==
   dependencies:
     "@expo/dom-webview" "^58.0.2"
     "@expo/log-box-utils" "^58.0.2"
@@ -1035,12 +1035,12 @@
     invariant "^2.2.4"
     jest-worker "^29.7.0"
 
-"@expo/metro-runtime@~58.0.15":
-  version "58.0.15"
-  resolved "https://registry.yarnpkg.com/@expo/metro-runtime/-/metro-runtime-58.0.15.tgz#0424b46d90a2dcd5989140670830ea19fdac59fa"
-  integrity sha512-csALn54hZUkHFM3FofWlU5MQcJB62deCt+JtHOhQogRT+k/VTtTuhLQCrCUOtO2MAUsyhrcRRa6Nh79e1bkvfg==
+"@expo/metro-runtime@~58.0.19":
+  version "58.0.19"
+  resolved "https://registry.yarnpkg.com/@expo/metro-runtime/-/metro-runtime-58.0.19.tgz#1e16ccbff20661ae7c3c63efc69339c2efe27e7a"
+  integrity sha512-79sGaqzMJMXGoMg0wMlv3VyE+6ZgTVgRr0mQyb/XvDuu1RsfAiQUqOV++RBdcu0bTQUO2J35/PA9fFWH3VBLbg==
   dependencies:
-    "@expo/log-box" "^58.0.13"
+    "@expo/log-box" "^58.0.16"
     anser "^1.4.9"
     pretty-format "^29.7.0"
     stacktrace-parser "^0.1.10"
