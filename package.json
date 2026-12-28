@@ -24,7 +24,7 @@
     "@babel/core": "^7.29.20",
     "@types/react": "~19.3.4",
     "react-native-dotenv": "^5.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "private": true
 }
